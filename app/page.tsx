@@ -1,14 +1,11 @@
 "use client";
 
-import React from "react";
+import React, { useRef } from "react";
 import { motion } from "framer-motion";
 import { ShoppingCart, Leaf, Star } from "lucide-react";
 
 export default function App() {
-  const scrollToCTA = () => {
-    document.getElementById("pesan").scrollIntoView({ behavior: "smooth" });
-  };
-
+  
   return (
     <div className="bg-linear-to-b from-yellow-100 to-green-100 min-h-screen flex flex-col items-center text-gray-800 scroll-smooth">
       {/* ✅ Navbar Baru */}
@@ -18,10 +15,10 @@ export default function App() {
           <h1 className="text-2xl font-bold text-green-700">BERAS PUNEL</h1>
         </div>
         <button
-          onClick={scrollToCTA}
+          // onClick={scrollToCTA}
           className="bg-green-600/90 hover:bg-green-700/90 text-white px-5 py-2 rounded-full font-semibold transition"
         >
-          Pesan Sekarang
+          <a href="https://wa.me/6282332904617">Pesan Sekarang</a>
         </button>
       </nav>
 
@@ -43,10 +40,11 @@ export default function App() {
             </span>
           </p>
           <button
-            onClick={scrollToCTA}
+            // onClick={scrollToCTA}
             className="bg-green-600/90 hover:bg-green-700/90 text-white px-6 py-3 rounded-full font-semibold flex items-center mx-auto md:mx-0 transition"
           >
-            <ShoppingCart className="mr-2" /> Beli Sekarang
+            <ShoppingCart className="mr-2" />{" "}
+            <a href="https://wa.me/6282332904617">Beli Sekarang</a>
           </button>
         </motion.div>
 
